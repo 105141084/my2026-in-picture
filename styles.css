@@ -1327,7 +1327,7 @@ blockquote {
 }
 
 .zoom-scroll-track {
-  --zoom-steps: 12;
+  --zoom-steps: 11;
   position: relative;
   height: calc((var(--zoom-steps) + 1) * 100svh);
   min-height: calc(100% + 1px);

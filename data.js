@@ -95,7 +95,6 @@ window.YEAR_DATA = {
     "loop-05": { x: 0.5, y: 0.54 },
     "loop-06": { x: 0.52, y: 0.62 },
     "loop-07": { x: 0.5, y: 0.44 },
-    "loop-08": { x: 0.5, y: 0.42 },
     "yunnan-01": { x: 0.34, y: 0.47 },
     "yunnan-02": { x: 0.55, y: 0.48 },
     "yunnan-07": { x: 0.32, y: 0.43 },
@@ -133,10 +132,6 @@ window.YEAR_DATA = {
       { corner: "top-right", x: 0.79, y: 0.065 },
       { corner: "bottom-left", x: 0.065, y: 0.805 },
       { corner: "bottom-mid", x: 0.33, y: 0.805 },
-    ],
-    "loop-08": [
-      { corner: "bottom-left", x: 0.065, y: 0.805 },
-      { corner: "bottom-right", x: 0.79, y: 0.805 },
     ],
     "yunnan-01": [
       { corner: "top-left", x: 0.065, y: 0.065 },
@@ -183,10 +178,6 @@ window.YEAR_DATA = {
     {
       photo: "loop-07",
       target: { x: 0.035, y: 0.07, width: 0.145, height: 0.13 },
-    },
-    {
-      photo: "loop-08",
-      target: { x: 0.79, y: 0.085, width: 0.145, height: 0.13 },
     },
     {
       photo: "yunnan-01",
