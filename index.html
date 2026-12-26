@@ -1,0 +1,621 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="START：一本由 2026 年照片、纸张和文字组成的个人年度影像档案。"
+    />
+    <meta name="theme-color" content="#ebe8e2" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="my2026 in picture" />
+    <meta
+      property="og:description"
+      content="49 张照片，6 个章节。点开 START，进入我的 2026。"
+    />
+    <meta property="og:image" content="assets/social/og-cover.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <title>my2026 in picture</title>
+    <link rel="stylesheet" href="styles.css?v=20261226-4" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23ebe8e2'/%3E%3Ctext x='32' y='43' font-size='28' font-family='Georgia' font-weight='700' text-anchor='middle' fill='%23111111'%3E26%3C/text%3E%3C/svg%3E"
+    />
+  </head>
+  <body data-view="home">
+    <div class="paper-surface" aria-hidden="true"></div>
+
+    <main id="app">
+      <section
+        class="view home-view is-active"
+        id="homeView"
+        aria-labelledby="homePageTitle"
+      >
+        <h1 class="sr-only" id="homePageTitle">my2026 in picture</h1>
+        <header class="home-header">
+          <a class="wordmark" href="#home" data-go-home aria-label="返回首页">
+            <span>2026</span>
+            <span>YEARBOOK</span>
+          </a>
+
+          <nav class="home-nav" aria-label="首页导航">
+            <button type="button" data-go-home>年度封面</button>
+            <button type="button" data-open-directory>旅行章节</button>
+            <button type="button" data-open-zoom>无限缩放</button>
+            <button type="button" data-open-all-photos>全部影像</button>
+          </nav>
+
+          <button
+            class="menu-button"
+            type="button"
+            aria-label="打开年度目录"
+            data-open-directory
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </header>
+
+        <div class="home-collage" id="homeCollage" aria-hidden="true"></div>
+
+        <div class="home-center">
+          <div class="start-composition">
+            <span class="hero-poem" aria-hidden="true">
+              <span class="poem-line poem-line--first">
+                <span class="poem-char"><span>m</span></span>
+                <span class="poem-char"><span>y</span></span>
+                <span class="poem-char"><span>2</span></span>
+                <span class="poem-char"><span>0</span></span>
+                <span class="poem-char"><span>2</span></span>
+                <span class="poem-char"><span>6</span></span>
+              </span>
+              <span class="poem-line poem-line--second">
+                <span class="poem-char"><span>i</span></span>
+                <span class="poem-char"><span>n</span></span>
+                <span class="poem-space" aria-hidden="true"></span>
+                <span class="poem-char"><span>p</span></span>
+                <span class="poem-char"><span>i</span></span>
+                <span class="poem-char"><span>c</span></span>
+                <span class="poem-char"><span>t</span></span>
+                <span class="poem-char"><span>u</span></span>
+                <span class="poem-char"><span>r</span></span>
+                <span class="poem-char"><span>e</span></span>
+              </span>
+            </span>
+            <button
+              class="start-button"
+              id="startButton"
+              type="button"
+              aria-label="点击 START 进入年度目录"
+            >
+              <span class="start-bars" aria-hidden="true">
+                <span class="start-bar start-bar--title">START</span>
+              </span>
+            </button>
+          </div>
+        </div>
+
+        <p class="home-meta">
+          <span>49 PHOTOS</span>
+          <span>06 CHAPTERS</span>
+          <span>SHANGHAI / 2026</span>
+          <span class="home-social">PHOTO / PAPER / MEMORY</span>
+        </p>
+      </section>
+
+      <section
+        class="view directory-view"
+        id="directoryView"
+        aria-labelledby="directoryTitle"
+        aria-hidden="true"
+        inert
+      >
+        <header class="sub-header">
+          <button class="back-link" type="button" data-go-home>
+            <span aria-hidden="true">←</span>
+            返回封面
+          </button>
+          <span class="sub-header-title">THE DIRECTORY / 2026</span>
+          <div class="sub-menu">
+            <nav class="sub-menu-links" aria-label="目录页快捷导航">
+              <button type="button" data-go-home>年度封面</button>
+              <button class="is-active" type="button" data-open-directory>
+                旅行章节
+              </button>
+              <button type="button" data-open-zoom>无限缩放</button>
+              <button type="button" data-open-all-photos>全部影像</button>
+            </nav>
+            <button
+              class="sub-menu-toggle"
+              type="button"
+              aria-label="展开完整导航"
+              aria-expanded="false"
+              aria-controls="directoryNavMenu"
+              data-sub-menu-toggle
+            >
+              <span></span>
+              <span></span>
+              <span></span>
+            </button>
+            <nav
+              class="sub-menu-panel"
+              id="directoryNavMenu"
+              aria-label="目录页导航"
+              hidden
+            >
+              <button type="button" data-go-home>年度封面</button>
+              <button type="button" data-open-directory>旅行章节</button>
+              <button type="button" data-open-zoom>无限缩放</button>
+              <button type="button" data-open-all-photos>全部影像</button>
+            </nav>
+          </div>
+        </header>
+
+        <div class="directory-heading">
+          <p class="micro-label">CHOOSE A CHAPTER</p>
+          <h1 id="directoryTitle">
+            下一页，<br />
+            <em>翻到哪里？</em>
+          </h1>
+        </div>
+
+        <div class="chapter-rail-shell">
+          <ol class="chapter-track" id="chapterTrack"></ol>
+        </div>
+
+        <div class="rail-footer">
+          <div class="rail-progress" aria-hidden="true">
+            <span id="railProgress"></span>
+          </div>
+          <p class="rail-count" id="railCount">01 / 06</p>
+          <div class="rail-controls">
+            <button type="button" id="railPrev" aria-label="上一组分类">
+              ←
+            </button>
+            <button type="button" id="railNext" aria-label="下一组分类">
+              →
+            </button>
+          </div>
+          <p class="rail-hint">滚动、拖拽或使用方向键浏览章节</p>
+        </div>
+      </section>
+
+      <section
+        class="view zoom-view"
+        id="zoomView"
+        aria-labelledby="zoomTitle"
+        aria-hidden="true"
+        inert
+      >
+        <header class="sub-header zoom-header">
+          <button class="back-link" type="button" data-go-home>
+            <span aria-hidden="true">←</span>
+            返回封面
+          </button>
+          <span class="sub-header-title">INFINITE ZOOM / 2026</span>
+          <div class="sub-menu">
+            <nav class="sub-menu-links" aria-label="无限缩放页快捷导航">
+              <button type="button" data-go-home>年度封面</button>
+              <button type="button" data-open-directory>旅行章节</button>
+              <button class="is-active" type="button" data-open-zoom>
+                无限缩放
+              </button>
+              <button type="button" data-open-all-photos>全部影像</button>
+            </nav>
+            <button
+              class="sub-menu-toggle"
+              type="button"
+              aria-label="展开完整导航"
+              aria-expanded="false"
+              aria-controls="zoomNavMenu"
+              data-sub-menu-toggle
+            >
+              <span></span>
+              <span></span>
+              <span></span>
+            </button>
+            <nav
+              class="sub-menu-panel"
+              id="zoomNavMenu"
+              aria-label="无限缩放页导航"
+              hidden
+            >
+              <button type="button" data-go-home>年度封面</button>
+              <button type="button" data-open-directory>旅行章节</button>
+              <button type="button" data-open-zoom>无限缩放</button>
+              <button type="button" data-open-all-photos>全部影像</button>
+            </nav>
+          </div>
+        </header>
+
+        <div class="zoom-scroll" id="zoomScroll">
+          <div class="zoom-scroll-track" id="zoomScrollTrack">
+            <div class="zoom-sticky">
+              <div class="zoom-layout">
+                <aside class="zoom-intro">
+                  <p class="micro-label">FLICK / PHOTO-IN-PHOTO</p>
+                  <h1 id="zoomTitle">
+                    <span>FLICK</span>
+                    <em>缩进一张<br />照片里。</em>
+                  </h1>
+                  <p class="zoom-description">
+                    不是视频。下一张照片先铺满画面，上一张再慢慢缩成画中画，旅程就自然翻到了下一页。
+                  </p>
+
+                  <div class="zoom-caption">
+                    <span id="zoomPhotoCounter">01 / 12</span>
+                    <span id="zoomPhotoLabel">无限循环 / 1</span>
+                  </div>
+
+                  <div class="zoom-actions">
+                    <button
+                      class="zoom-play"
+                      id="zoomPlayToggle"
+                      type="button"
+                      aria-label="暂停自动缩放"
+                    >
+                      <span class="zoom-play__icon" aria-hidden="true"></span>
+                      <span class="zoom-play__text">暂停</span>
+                    </button>
+                    <button
+                      class="zoom-replay"
+                      id="zoomReplay"
+                      type="button"
+                    >
+                      从头播放
+                    </button>
+                  </div>
+
+                  <ol
+                    class="zoom-sequence"
+                    id="zoomSequence"
+                    aria-label="缩放照片顺序"
+                  ></ol>
+
+                  <p class="zoom-hint">
+                    滚动 / 再次滑动查看 · 点击缩略图跳转
+                  </p>
+                </aside>
+
+                <div class="zoom-visual">
+                  <div class="zoom-frame">
+                    <div
+                      class="zoom-stage"
+                      id="zoomStage"
+                      role="img"
+                      aria-label="照片从内向外放大，下一张照片铺满画面"
+                    >
+                      <img
+                        class="zoom-base"
+                        id="zoomBase"
+                        src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw=="
+                        alt=""
+                      />
+                      <div
+                        class="zoom-layers"
+                        id="zoomLayers"
+                        aria-hidden="true"
+                      ></div>
+                      <div class="zoom-vignette" aria-hidden="true"></div>
+                      <div class="zoom-stage-label">
+                        <span>PHOTO-LED</span>
+                        <span>NO VIDEO</span>
+                      </div>
+                    </div>
+
+                    <div class="zoom-progress" aria-hidden="true">
+                      <span id="zoomProgressBar"></span>
+                    </div>
+                    <div class="zoom-transition-label" aria-live="polite">
+                      <span id="zoomTransitionCounter">TRANSITION 01 / 12</span>
+                      <span id="zoomPercent">000%</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="view all-photos-view"
+        id="allPhotosView"
+        aria-labelledby="allPhotosTitle"
+        aria-hidden="true"
+        inert
+      >
+        <header class="sub-header all-photos-header">
+          <button class="back-link" type="button" data-go-home>
+            <span aria-hidden="true">←</span>
+            返回封面
+          </button>
+          <span class="sub-header-title">ALL IMAGES / 2026</span>
+          <div class="sub-menu">
+            <nav class="sub-menu-links" aria-label="全部影像页快捷导航">
+              <button type="button" data-go-home>年度封面</button>
+              <button type="button" data-open-directory>旅行章节</button>
+              <button type="button" data-open-zoom>无限缩放</button>
+              <button class="is-active" type="button" data-open-all-photos>
+                全部影像
+              </button>
+            </nav>
+            <button
+              class="sub-menu-toggle"
+              type="button"
+              aria-label="展开完整导航"
+              aria-expanded="false"
+              aria-controls="allPhotosNavMenu"
+              data-sub-menu-toggle
+            >
+              <span></span>
+              <span></span>
+              <span></span>
+            </button>
+            <nav
+              class="sub-menu-panel"
+              id="allPhotosNavMenu"
+              aria-label="全部影像页导航"
+              hidden
+            >
+              <button type="button" data-go-home>年度封面</button>
+              <button type="button" data-open-directory>旅行章节</button>
+              <button type="button" data-open-zoom>无限缩放</button>
+              <button type="button" data-open-all-photos>全部影像</button>
+            </nav>
+          </div>
+        </header>
+
+        <div class="vortex-layout">
+          <aside class="vortex-intro">
+            <p class="micro-label">VORTEX / 49 FRAMES</p>
+            <h1 id="allPhotosTitle">
+              把这一年<br />
+              <em>转成一段影像。</em>
+            </h1>
+            <p class="vortex-description">
+              照片随机播放，在画面中形成连续流动的影像涡旋。滚轮、方向键或下方按钮，都能跳转到下一张随机影像。
+            </p>
+
+            <div class="vortex-caption" aria-live="polite">
+              <div class="vortex-caption-meta">
+                <span id="vortexChapter">大阪冬日 / OSAKA</span>
+                <span id="vortexCounter">01 / 49</span>
+              </div>
+              <p id="vortexQuote"></p>
+            </div>
+
+            <p class="vortex-hint">
+              滚动 / 左右滑动 · 点击任意照片查看完整影像与简介
+            </p>
+          </aside>
+
+          <section class="vortex-player" aria-label="全部影像播放器">
+            <div class="vortex-frame" id="vortexFrame">
+              <canvas
+                class="vortex-canvas"
+                id="vortexCanvas"
+                aria-hidden="true"
+              ></canvas>
+              <div class="vortex-haze" aria-hidden="true"></div>
+
+              <div class="vortex-center-media" id="vortexCenterMedia">
+                <button
+                  class="vortex-photo-button"
+                  id="vortexPhotoButton"
+                  type="button"
+                  aria-label="查看当前照片"
+                >
+                  <img
+                    id="vortexCenterImage"
+                    src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw=="
+                    alt=""
+                  />
+                  <span class="vortex-photo-number" id="vortexPhotoNumber"
+                    >01</span
+                  >
+                  <span class="vortex-photo-open" aria-hidden="true"
+                    >VIEW LARGE ↗</span
+                  >
+                </button>
+              </div>
+
+              <div class="vortex-frame-label" aria-hidden="true">
+                <span>MEMORY IN MOTION</span>
+                <span id="vortexIndexStamp">01 — 49</span>
+              </div>
+            </div>
+
+            <div class="vortex-controls" aria-label="影像播放控制">
+              <button id="vortexPrev" type="button" aria-label="上一张照片">
+                <span aria-hidden="true">←</span>
+                <span>上一张</span>
+              </button>
+              <button
+                class="vortex-play is-playing"
+                id="vortexPlayToggle"
+                type="button"
+                aria-label="暂停自动播放"
+              >
+                <span class="vortex-play__icon" aria-hidden="true"></span>
+                <span class="vortex-play__text">暂停</span>
+              </button>
+              <button id="vortexNext" type="button" aria-label="下一张照片">
+                <span>下一张</span>
+                <span aria-hidden="true">→</span>
+              </button>
+            </div>
+
+            <div class="vortex-progress-row">
+              <span id="vortexProgressLabel">01 / 49</span>
+              <div class="vortex-progress" aria-hidden="true">
+                <span id="vortexProgressBar"></span>
+              </div>
+              <span>CLICK PHOTO TO READ</span>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section
+        class="view chapter-view"
+        id="chapterView"
+        aria-labelledby="chapterTitle"
+        aria-hidden="true"
+        inert
+      >
+        <header class="sub-header chapter-header">
+          <button class="back-link" type="button" data-back-directory>
+            <span aria-hidden="true">←</span>
+            返回目录
+          </button>
+          <span class="sub-header-title" id="chapterIndex"
+            >CHAPTER 01 / 06</span
+          >
+          <div class="sub-menu">
+            <nav class="sub-menu-links" aria-label="章节页快捷导航">
+              <button type="button" data-go-home>年度封面</button>
+              <button class="is-active" type="button" data-open-directory>
+                旅行章节
+              </button>
+              <button type="button" data-open-zoom>无限缩放</button>
+              <button type="button" data-open-all-photos>全部影像</button>
+            </nav>
+            <button
+              class="sub-menu-toggle"
+              type="button"
+              aria-label="展开完整导航"
+              aria-expanded="false"
+              aria-controls="chapterNavMenu"
+              data-sub-menu-toggle
+            >
+              <span></span>
+              <span></span>
+              <span></span>
+            </button>
+            <nav
+              class="sub-menu-panel"
+              id="chapterNavMenu"
+              aria-label="章节页导航"
+              hidden
+            >
+              <button type="button" data-go-home>年度封面</button>
+              <button type="button" data-open-directory>旅行章节</button>
+              <button type="button" data-open-zoom>无限缩放</button>
+              <button type="button" data-open-all-photos>全部影像</button>
+            </nav>
+          </div>
+        </header>
+
+        <div class="chapter-stage" id="chapterStage">
+          <aside class="chapter-outline">
+            <p class="micro-label" id="chapterKicker">MEMORY CHAPTER</p>
+            <h1 id="chapterTitle">北京漫游</h1>
+            <p id="chapterDescription"></p>
+            <div class="chapter-outline-meta">
+              <span id="chapterSlideCounter">01 / 01</span>
+              <span>SCROLL / SWIPE</span>
+            </div>
+            <div class="chapter-slide-controls">
+              <button
+                id="chapterSlidePrev"
+                type="button"
+                aria-label="上一张照片"
+              >
+                ←
+              </button>
+              <button
+                id="chapterSlideNext"
+                type="button"
+                aria-label="下一张照片"
+              >
+                →
+              </button>
+            </div>
+          </aside>
+
+          <section class="chapter-gallery-shell" aria-label="章节照片">
+            <ol class="chapter-gallery" id="chapterGallery"></ol>
+            <p class="chapter-empty" id="chapterEmpty" hidden>
+              <strong>暂无照片</strong>
+              <span>NO FRAMES YET</span>
+            </p>
+          </section>
+        </div>
+
+        <footer class="chapter-footer">
+          <span id="chapterCount">10 FRAMES</span>
+          <span>滚轮 / 左右滑动 · 点击照片查看大图</span>
+        </footer>
+      </section>
+    </main>
+
+    <dialog class="photo-dialog" id="photoDialog" aria-labelledby="photoTitle">
+      <div class="photo-dialog-inner">
+        <button
+          class="dialog-close"
+          id="dialogClose"
+          type="button"
+          aria-label="关闭照片"
+        >
+          <span></span>
+          <span></span>
+        </button>
+        <button
+          class="photo-arrow photo-arrow--prev"
+          id="photoPrev"
+          type="button"
+          aria-label="上一张"
+        >
+          ←
+        </button>
+        <figure>
+          <div class="photo-dialog-image">
+            <img
+              id="dialogImage"
+              src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw=="
+              alt=""
+            />
+          </div>
+          <figcaption>
+            <div>
+              <span class="micro-label" id="photoIndex">01 / 10</span>
+              <h2 id="photoTitle">照片标题</h2>
+              <p id="photoCaption"></p>
+            </div>
+            <div class="photo-dialog-meta">
+              <span id="photoChapter">北京漫游</span>
+              <span id="photoLocation">BEIJING</span>
+            </div>
+          </figcaption>
+        </figure>
+        <button
+          class="photo-arrow photo-arrow--next"
+          id="photoNext"
+          type="button"
+          aria-label="下一张"
+        >
+          →
+        </button>
+      </div>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <audio
+      id="bgmAudio"
+      src="assets/audio/seven-days-city-forever.mp3"
+      preload="auto"
+      loop
+      playsinline
+    ></audio>
+
+    <script src="assets/vendor/gsap.min.js"></script>
+    <script src="data.js?v=20261226-4"></script>
+    <script src="photo-manifest.js?v=20261226-4"></script>
+    <script src="app.js?v=20261226-4"></script>
+  </body>
+</html>

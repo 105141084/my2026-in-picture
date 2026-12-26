@@ -1,0 +1,22 @@
+# Local-only working material
+/preview/
+/docs/
+/tools/
+**/__pycache__/
+*.pyc
+
+# Unused or local-only files
+/assets/textures/paper-base-clear.png
+/assets/textures/p1-paper.png
+/assets/photos/README.md
+
+# Machine-specific and secret files
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+.DS_Store
+Thumbs.db
+
