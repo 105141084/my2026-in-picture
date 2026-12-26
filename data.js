@@ -8,10 +8,10 @@
 window.YEAR_DATA = {
   site: {
     year: 2026,
-    owner: "YOUR NAME",
+    owner: "105141084",
     title: "my2026 in picture",
     description: "49 张照片，六段旅程。点开 START，进入我的 2026。",
-    siteUrl: "https://your-domain.com",
+    siteUrl: "https://105141084.github.io/my2026-in-picture/",
     demoMode: false,
   },
 
